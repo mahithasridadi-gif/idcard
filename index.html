@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://aframe.io"></script>
+    <script src="https://jsdelivr.net"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <a-scene mindar-image="imageTargetSrc: ./targets.mind;" vr-mode-ui="enabled: false">
+      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
+      
+    </a-scene>
+
+    <script>
+      document.querySelector("#id-target").addEventListener("targetFound", () => {
+        window.location.href = "https://www.snapchat.com/add/mahithasri006?share_id=uxknHH-C5MY&locale=en-US";
+      });
+    </script>
+  </body>
+</html>
